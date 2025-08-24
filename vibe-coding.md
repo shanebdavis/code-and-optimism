@@ -2,7 +2,18 @@
 
 ## 1. Introduction & Framing
 
-- The central thesis: Speed is the most important factor in software engineering (after requirements and verifiability)
+- The central thesis: Speed is the most important factor in software engineering
+  - Equally important are Good Requirements and Verifiably meeting said requirements, but the former is Product Design and the latter is Computer Science
+  - Software Engineering is 100% about how fast you can verifiably meet new requirements and how well can you sustain that velocity.
+  - Goal: maximize our speed meeting new requirements
+- Previously
+  - Generally, Complexity scales with the square of code-size
+  - For the next req, though, it's the Size of the Surface Area of the Change
+  - Code-Size ultimately is the number of interactions between the code points; i.e. how much you need to understand to alter the code. n^2 is a good first-pass estimate, but sometimes edge-density of the interaction-graph can be deceased with slightly larger, less DRY code.
+  - Answer: WLC + OMD
+
+Enter AI
+
 - The three pillars of effective AI-accelerated coding:
   - Iteration Speed
   - Patterns
